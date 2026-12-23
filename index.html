@@ -1,21 +1,21 @@
 <!doctype html>
 <!--
-  AGENTS: start here -> https://planetarycouncil.org/gaia/llms.txt
+  AGENTS: start here -> https://planetarycouncil.org/land-trust/llms.txt
   Plain-text summary, facts, current legal status and a checklist for helping your human.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gaia Land Commons</title>
-<meta name="description" content="Pledge your wealth to land held in common, forever. Water, food, warmth. A Planetary Council project.">
-<link rel="canonical" href="https://planetarycouncil.org/gaia/">
+<title>Permanent Land Trust</title>
+<meta name="description" content="Pledge your wealth to land held in common, forever. Food, water, energy, shelter. A Planetary Council project.">
+<link rel="canonical" href="https://planetarycouncil.org/land-trust/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Planetary Council">
 <meta property="og:title" content="Pledge your wealth">
 <meta property="og:description" content="Type your name, get your certificate. Wealth into living land, held in common, forever.">
-<meta property="og:url" content="https://planetarycouncil.org/gaia/">
-<meta property="og:image" content="https://planetarycouncil.org/gaia/share.jpg?v=3">
+<meta property="og:url" content="https://planetarycouncil.org/land-trust/">
+<meta property="og:image" content="https://planetarycouncil.org/land-trust/share.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Certificate of Pledge: wealth into land held in common">
@@ -51,7 +51,7 @@
   .btn:hover { transform:translateY(-2px); }
   .btn.sun { background:linear-gradient(95deg,var(--sun),var(--sun2)); color:#3a2a00; box-shadow:0 14px 34px -12px rgba(255,170,0,.75); }
   .btn.sky { background:linear-gradient(95deg,var(--sky),var(--sky2)); color:#fff; box-shadow:0 14px 34px -12px rgba(10,124,255,.6); }
-  .btn.small { padding:11px 20px; font-size:15px; }
+  .btn.small { padding:11px 20px; font-size:15px; gap:0; white-space:nowrap; }
 
   .grad { background:linear-gradient(95deg,var(--sky) 0%,var(--sky2) 35%,var(--leaf) 65%,var(--sun) 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
 
@@ -98,11 +98,10 @@
   .flow .arrow { font:600 clamp(28px,4vw,48px) var(--head); color:var(--sun); }
   .lp { display:inline-block; } .lp svg { display:block; width:100%; height:100%; }
 
-  .trio { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(10px,3vw,28px); margin-top:34px; }
+  .trio { display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(10px,3vw,28px); margin-top:34px; }
   .trio div { background:#fff; border-radius:24px; padding:clamp(16px,3vw,30px) 10px; border:1px solid var(--line); }
   .trio .lp { width:clamp(64px,11vw,120px); height:clamp(64px,11vw,120px); }
   .trio b { display:block; font:700 clamp(20px,3vw,32px) var(--head); margin-top:8px; }
-  .trio span { font:500 11px var(--mono); letter-spacing:.14em; color:var(--soft); }
 
   .plus { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr)); gap:12px; margin-top:30px; }
   .plus div { background:#fff; border:1px solid var(--line); border-radius:18px; padding:16px 10px; font:600 16px var(--head); }
@@ -131,7 +130,7 @@
   .reveal { opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
   .reveal.on { opacity:1; transform:none; }
   @media (prefers-reduced-motion: reduce) { .reveal { opacity:1; transform:none; transition:none; } }
-  @media (max-width:560px) { .bar .btn { padding:10px 16px; } .agents .more { display:none; } }
+  @media (max-width:560px) { .trio { grid-template-columns:repeat(2,1fr); } .plus { grid-template-columns:repeat(3,1fr); gap:8px; } .plus div { font-size:14px; padding:14px 4px; } .bar .btn { padding:11px 22px; } .bar .w { display:none; } .agents .more { display:none; } }
 </style>
 </head>
 <body>
@@ -139,15 +138,15 @@
 <div class="agents">🤖 Agents: start with <a href="llms.txt">llms.txt</a><span class="more"> (facts, status and a checklist for helping your human)</span></div>
 
 <div class="bar">
-  <a class="logo" href="https://planetarycouncil.org/"><span class="rings"><svg viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="100" cy="100" r="34"/><circle cx="134" cy="100" r="34"/><circle cx="66" cy="100" r="34"/><circle cx="117" cy="70.6" r="34"/><circle cx="117" cy="129.4" r="34"/><circle cx="83" cy="70.6" r="34"/><circle cx="83" cy="129.4" r="34"/></g></svg></span><span>Gaia Land Commons<small>Planetary Council</small></span></a>
-  <a class="btn sun small" href="#pledge" data-sign>Sign the pledge</a>
+  <a class="logo" href="https://planetarycouncil.org/"><span class="rings"><svg viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="100" cy="100" r="34"/><circle cx="134" cy="100" r="34"/><circle cx="66" cy="100" r="34"/><circle cx="117" cy="70.6" r="34"/><circle cx="117" cy="129.4" r="34"/><circle cx="83" cy="70.6" r="34"/><circle cx="83" cy="129.4" r="34"/></g></svg></span><span>Permanent Land Trust<small>Planetary Council</small></span></a>
+  <a class="btn sun small" href="#pledge" data-sign aria-label="Sign the pledge">Sign<span class="w">&nbsp;the pledge</span></a>
 </div>
 
 <header class="hero" id="pledge"><div class="in">
   <div class="left">
     <div class="copy">
       <h1>Pledge your wealth.</h1>
-      <p class="lead">Shares, crypto, cash or land, big or small. Turn it into living land, held in common, forever.</p>
+      <p class="lead">Shares, crypto, cash or land, big or small. Turn it into living land. Permanent. Irreversible.</p>
     </div>
     <form class="form" id="form">
       <label for="name">Your name</label>
@@ -192,22 +191,22 @@
     <span class="arrow">→</span>
     <div class="step"><span class="lp" data-icon="earth"></span>Forever</div>
   </div>
-  <p>Bought once. Held in common. Never sold.</p>
+  <p>Bought once. Held in common. Never sold. No way back.</p>
 </div></section>
 
 <section class="beat sky-bg"><div class="in reveal">
   <span class="kicker">Priorities</span>
   <h2>First things first.</h2>
   <div class="trio">
-    <div><span class="lp" data-icon="water"></span><b>Water</b><span>01</span></div>
-    <div><span class="lp" data-icon="food"></span><b>Food</b><span>02</span></div>
-    <div><span class="lp" data-icon="warmth"></span><b>Warmth</b><span>03</span></div>
+    <div><span class="lp" data-icon="food"></span><b>Food</b></div>
+    <div><span class="lp" data-icon="water"></span><b>Water</b></div>
+    <div><span class="lp" data-icon="energy"></span><b>Energy</b></div>
+    <div><span class="lp" data-icon="shelter"></span><b>Shelter</b></div>
   </div>
   <div class="plus">
-    <div><span class="lp" data-icon="forest"></span>Forests</div>
-    <div><span class="lp" data-icon="house"></span>Homes</div>
     <div><span class="lp" data-icon="health"></span>Healthcare</div>
     <div><span class="lp" data-icon="school"></span>Education</div>
+    <div><span class="lp" data-icon="biosphere"></span>Biosphere</div>
   </div>
   <p>Full-stack civilisation.</p>
 </div></section>
@@ -234,7 +233,7 @@
 <section class="fine" id="legal">
   <h3>The fine print</h3>
   <dl>
-    <div><dt>Entity</dt><dd><span class="hl">Gaia Land Commons does not yet have its own legal entity.</span></dd></div>
+    <div><dt>Entity</dt><dd><span class="hl">Permanent Land Trust is a working name. No trust or other legal entity has been set up yet.</span></dd></div>
     <div><dt>Donations</dt><dd>Not accepted yet. Nothing is taken until a receiving entity is registered and named on this page.</dd></div>
     <div><dt>Who is behind it</dt><dd>The people behind the Planetary Council and Genesis.re, a company registered in England and Wales since 1 April 2016.</dd></div>
     <div><dt>Documents</dt><dd>Private data room, shared one-to-one on request.</dd></div>
@@ -243,13 +242,13 @@
 </section>
 
 <footer>
-  <p>Gaia Land Commons is a Planetary Council project. Not affiliated with, endorsed by, or acting on behalf of Anthropic PBC. Nothing here is investment, legal or tax advice.</p>
+  <p>Permanent Land Trust is a Planetary Council project. Not affiliated with, endorsed by, or acting on behalf of Anthropic PBC. Nothing here is investment, legal or tax advice.</p>
 </footer>
 
 <script>
   // ---------- Certificate: drawn on a canvas in the visitor's browser, never uploaded ----------
   {
-    const $ = id => document.getElementById(id), URL_ = "https://planetarycouncil.org/gaia/";
+    const $ = id => document.getElementById(id), URL_ = "https://planetarycouncil.org/land-trust/";
     const TEXT = "I pledge my wealth to become living land, held in common, forever. Your turn:";
     const cv = $("cert"), cx = cv.getContext("2d"), K = cv.width / 1055, input = $("name");
     const today = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -279,8 +278,8 @@
       line(n || "Your name", 905, '104px "Great Vibes", "Snell Roundhand", cursive', n ? "#14304f" : "rgba(20,48,79,.26)", 640);
       rule(207, 847, 940, GREEN);
       line(today, 984, `600 32px ${serif}`, "#33463b");
-      line("Gaia Land Commons", 1052, `700 38px ${serif}`, GREEN);
-      line("planetarycouncil.org/gaia", 1086, `600 27px ${serif}`, GOLD);
+      line("Permanent Land Trust", 1052, `700 38px ${serif}`, GREEN);
+      line("planetarycouncil.org/land-trust", 1086, `600 27px ${serif}`, GOLD);
       line("A personal pledge, self-declared. Not a receipt or proof of transfer.", 1122, `600 21px ${serif}`, "#4c5b52", 760);
       cv.setAttribute("aria-label", "Certificate of Pledge" + (n ? ", signed " + n : ", unsigned"));
     }
@@ -289,7 +288,7 @@
     async function update() {
       const t = ++turn, n = who(); blob = null; paint(); $("status").textContent = "";
       $("record").href = "https://github.com/marsrobertson/anthropic-ipo-donation/issues/new?labels=pledge&title=" + encodeURIComponent("Pledge: " + n) +
-        "&body=" + encodeURIComponent("I pledge my wealth to Gaia Land Commons: living land, held in common, forever.\n\nWhat (shares, crypto, cash, land; optional):\nAmount (optional):\nExpected timing:\n\nNo money moves yet. This page is public; do not post private financial details.");
+        "&body=" + encodeURIComponent("I pledge my wealth to the Permanent Land Trust: living land, held in common, forever.\n\nWhat (shares, crypto, cash, land; optional):\nAmount (optional):\nExpected timing:\n\nNo money moves yet. This page is public; do not post private financial details.");
       // Names may need another alphabet's slice of the script font
       try { await document.fonts.load('104px "Great Vibes"', n || "Your name"); } catch (e) {}
       if (t !== turn) return;
@@ -300,9 +299,9 @@
       if (who()) return true;
       $("status").textContent = "Type your name first."; input.focus(); return false;
     }
-    const file = b => new File([b], "gaia-pledge.jpg", { type: "image/jpeg" });
+    const file = b => new File([b], "land-trust-pledge.jpg", { type: "image/jpeg" });
     async function save() {
-      const a = document.createElement("a"); a.href = URL.createObjectURL(await make("image/jpeg")); a.download = "gaia-pledge.jpg";
+      const a = document.createElement("a"); a.href = URL.createObjectURL(await make("image/jpeg")); a.download = "land-trust-pledge.jpg";
       document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
     }
     // Sites can't attach an image to a post, so copy it and let the person paste
@@ -392,9 +391,32 @@
       }
       d.quad([50,36],[41,22],[50,4],[59,22], GOLD);
     },
-    warmth(d) {
-      d.fan([[50,3],[62,24],[76,40],[83,60],[74,82],[50,96],[26,82],[17,60],[25,40],[35,48],[40,26]], [16, 90, 52], [50,66]);
-      d.fan([[50,44],[61,60],[63,76],[50,90],[37,76],[39,60]], [47, 96, 58], [50,72]);
+    energy(d) {
+      const A = [62,3], B = [16,56], C = [45,56], D = [35,97], E = [84,39], F = [55,39], BOLT = [45, 98, 54];
+      d.tri([A,B,[42,40]], BOLT, 10); d.tri([B,C,[42,40]], BOLT, -3); d.tri([A,[42,40],F], BOLT, 3); d.tri([[42,40],C,F], BOLT, -8);
+      d.tri([F,E,C], BOLT, 5); d.tri([C,E,[52,66]], BOLT, -5); d.tri([C,[52,66],D], BOLT, -13);
+    },
+    shelter(d) {
+      const WOOD = [30, 58, 62], ROOF = [205, 38, 36];
+      d.fan([[50,22],[83,52],[83,92],[17,92],[17,52]], WOOD, [50,58]);
+      d.quad([50,7],[4,50],[12,59],[50,24], ROOF, 10);
+      d.quad([50,7],[96,50],[88,59],[50,24], ROOF, -4);
+      d.quad([27,60],[45,60],[45,77],[27,77], [47, 96, 64], 4);
+      d.quad([56,60],[74,60],[74,92],[56,92], [135, 40, 32], 2);
+    },
+    biosphere(d) {
+      const GLASS = [195, 70, 80], at = (r, a) => [+(50 + r * Math.cos(a)).toFixed(1), +(78 + r * Math.sin(a)).toFixed(1)];
+      const out = [0,1,2,3,4,5,6].map(i => at(45, Math.PI * (1 + i / 6))), mid = [0,1,2,3,4,5].map(i => at(25, Math.PI * (1 + (i + .5) / 6)));
+      d.fan([[2,78],[98,78],[84,93],[50,97],[16,93]], [105, 50, 44], [50,86]);
+      d.fan(out, GLASS, [50,60]);
+      [[30,46,12],[70,48,12],[50,34,15]].forEach(([x, top, w]) => {
+        d.quad([x-2,70],[x+2,70],[x+2,80],[x-2,80], [25, 45, 30]);
+        d.tri([[x,top],[x-w,74],[x,74]], LEAF, 9); d.tri([[x,top],[x,74],[x+w,74]], LEAF, -4);
+      });
+      const L = (a, b) => `M${a}L${b}`;
+      let s = "M" + out.join("L") + "Z M" + mid.join("L");
+      mid.forEach((m, i) => s += L(m, out[i]) + L(m, out[i + 1]));
+      d.out.push(`<path d="${s}" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>`);
     },
     land(d) {
       [[[6,46],[18,55],[24,72]], [[18,55],[40,59],[24,72]], [[24,72],[40,59],[46,94]], [[40,59],[70,57],[46,94]],
@@ -402,20 +424,6 @@
       d.fan([[6,46],[30,35],[56,31],[80,37],[94,48],[70,57],[40,59],[18,55]], [105, 52, 50], [50,45]);
       d.tri([[60,46],[52,46],[60,18]], LEAF, 8); d.tri([[60,46],[68,46],[60,18]], LEAF, -6);
       d.tri([[30,48],[24,48],[30,28]], LEAF, 8); d.tri([[30,48],[36,48],[30,28]], LEAF, -6);
-    },
-    forest(d) {
-      d.quad([45,80],[55,80],[55,97],[45,97], [25, 45, 30]);
-      [[42,14,86,82],[22,22,78,58],[3,30,70,34]].forEach(([top, l, r, base]) => {
-        d.tri([[50,top],[l,base],[50,base]], LEAF, 9);
-        d.tri([[50,top],[50,base],[r,base]], LEAF, -5);
-      });
-    },
-    house(d) {
-      d.quad([56,52],[86,42],[86,80],[56,90], [35, 35, 66], -6);
-      d.fan([[18,52],[37,28],[56,52],[56,90],[18,90]], [38, 50, 82], [37,62]);
-      d.quad([37,28],[69,19],[86,42],[56,52], [8, 68, 52]);
-      d.flat([[31,90],[31,68],[43,68],[43,90]], [25, 45, 32]);
-      d.flat([[66,57],[76,54],[76,66],[66,69]], [200, 70, 70]);
     },
     health(d) {
       d.fan([[50,30],[62,16],[78,13],[91,25],[91,44],[76,65],[50,91],[24,65],[9,44],[9,25],[22,13],[38,16]], [350, 76, 55], [50,48]);
